@@ -1,7 +1,7 @@
 import 'dart:io';
 
 void main() {
-  print("votre âge :");
+  print("saisir votre âge :");
 
   try {
     String? input = stdin.readLineSync();
@@ -9,7 +9,10 @@ void main() {
     print("Votre âge est : $age");
   } on FormatException {
     print("Format invalide :entrer un nombre valide.");
+  } finally {
+    print("Fin d'operation");
   }
 }
+
 
 
